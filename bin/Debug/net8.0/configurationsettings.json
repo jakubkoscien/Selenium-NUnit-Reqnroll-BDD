@@ -1,0 +1,6 @@
+﻿{
+  "TestSettings": {
+    "LoginPage": "https://www.saucedemo.com",
+    "InventoryPage": "https://www.saucedemo.com/inventory.html"
+  }
+}

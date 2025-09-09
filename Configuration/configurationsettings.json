@@ -1,0 +1,6 @@
+﻿{
+  "TestSettings": {
+    "LoginUrl": "https://www.saucedemo.com",
+    "InventoryUrl": "https://www.saucedemo.com/inventory.html"
+  }
+}
